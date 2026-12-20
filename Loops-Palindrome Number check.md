@@ -65,4 +65,4 @@ Not Palindrome
 
 ### **Result**
 
-The Python program successfully checks whether the given number is a palindrome using a `while` loop by reversing the number and comparing it with the original number.
+The Python program successfully checks whether the given number is a palindrome using a while loop by reversing the number and comparing it with the original number.
