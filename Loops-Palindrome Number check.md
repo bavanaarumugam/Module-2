@@ -43,26 +43,4 @@ Not Palindrome
 ```
 
 ## Result
-### **Python Program – Palindrome Number Checker**
-
-```
-num = int(input("Enter a number: "))temp = numrev = 0while temp > 0:    rev = (10 * rev) + temp % 10    temp = temp // 10if rev == num:    print("Palindrome")else:    print("Not Palindrome")
-```
-
-### **Output 1**
-
-```
-Enter a number: 121
-Palindrome
-```
-
-### **Output 2**
-
-```
-Enter a number: 123
-Not Palindrome
-```
-
-### **Result**
-
 The Python program successfully checks whether the given number is a palindrome using a while loop by reversing the number and comparing it with the original number.
